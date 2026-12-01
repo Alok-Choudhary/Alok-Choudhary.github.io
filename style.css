@@ -42,7 +42,7 @@ summary{cursor:pointer;color:var(--accent);font-weight:500}
 footer{margin-top:4rem;padding-top:1rem;border-top:1px solid var(--rule);color:var(--muted);font-size:.85rem}
 /* home */
 .intro{display:grid;grid-template-columns:1fr;gap:0}
-.portrait{width:144px;height:144px;object-fit:cover;border-radius:50%;margin-bottom:1.25rem}
+.portrait{width:168px;height:168px;object-fit:cover;border-radius:50%;margin-bottom:1.25rem}
 .contact{list-style:none;padding:0;color:var(--muted);font-size:.95rem}
 /* students */
 .tablewrap{overflow-x:auto}
